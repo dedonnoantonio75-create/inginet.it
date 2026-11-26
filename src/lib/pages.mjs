@@ -627,7 +627,7 @@ export function extraSchemaFor(key, t, lang) {
       description: t.pages.clienti[v.key].text,
       thumbnailUrl: `${site.origin}/assets/video/${v.poster}.jpg`,
       contentUrl: `${site.origin}/assets/video/${v.file}.mp4`,
-      uploadDate: '2026-11-19',
+      uploadDate: '2026-11-19T12:00:00+01:00',
       duration: v.duration,
       inLanguage: 'it',
       publisher: { '@id': `${site.origin}/#organization` },

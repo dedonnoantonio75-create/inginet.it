@@ -114,7 +114,6 @@ export const clients = [
   { name: 'Olvix', url: 'https://www.olvix.net/', logo: 'olvix-marketplace-logo.png', sector: 'portali', tags: ['gestionali', 'marketplace', 'piattaforma', 'ai'], featured: true, own: true },
   { name: 'Cala dei Balcani', url: 'https://www.caladeibalcani.it/', logo: 'cala-dei-balcani-logo.png', sector: 'ricettivo', tags: ['sito', 'booking', 'seo'] },
   { name: 'Borgo Terra', url: 'https://www.borgoterra.com/', logo: 'borgo-terra-logo.png', sector: 'ricettivo', tags: ['sito', 'booking', 'seo'] },
-  { name: 'Corte dei Granai', url: 'https://www.cortedeigranai.it/', logo: 'corte-dei-granai-maglie-logo.png', sector: 'ricettivo', tags: ['sito', 'booking'] },
   { name: 'Style Sport 2', url: 'https://www.stylesport2.it/', logo: 'style-sport-2-pesca-nautica-subacquea-logo.png', sector: 'retail', tags: ['e-commerce', 'gestionale', 'multilingua'], featured: true, nexora: true },
   { name: 'Perle Marine', url: 'https://www.perlemarine.it/', logo: 'perle-marine-logo.png', sector: 'ricettivo', tags: ['sito', 'booking'] },
   { name: 'Le Dimore di Hanqorias', url: 'https://www.hanqorias.com/', logo: 'le-dimore-di-hanqorias-muro-leccese-logo.png', sector: 'ricettivo', tags: ['sito', 'multilingua', 'seo'] },

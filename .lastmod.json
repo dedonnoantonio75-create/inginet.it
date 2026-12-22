@@ -1,19 +1,19 @@
 {
   "https://www.inginet.it/": {
-    "impronta": "04eeb316636f",
-    "data": "2026-11-19"
+    "impronta": "c1450c3a0342",
+    "data": "2026-12-22"
   },
   "https://www.inginet.it/intelligenza-artificiale/": {
     "impronta": "88b9ce4f5c46",
     "data": "2026-09-11"
   },
   "https://www.inginet.it/servizi/": {
-    "impronta": "41ad9fac2150",
-    "data": "2026-09-11"
+    "impronta": "05cfa2822e6b",
+    "data": "2026-12-22"
   },
   "https://www.inginet.it/seo-e-indicizzazione/": {
-    "impronta": "aa4211776522",
-    "data": "2026-09-11"
+    "impronta": "5f448cf19e20",
+    "data": "2026-12-22"
   },
   "https://www.inginet.it/clienti/": {
     "impronta": "b7e6e847d8be",
@@ -35,6 +35,14 @@
     "impronta": "a02ff16b17dc",
     "data": "2026-09-09"
   },
+  "https://www.inginet.it/siti-web/": {
+    "impronta": "2140ee6c31c4",
+    "data": "2026-12-22"
+  },
+  "https://www.inginet.it/gestionali-personalizzati/": {
+    "impronta": "1cef75b8b80f",
+    "data": "2026-12-22"
+  },
   "https://www.inginet.it/en/": {
     "impronta": "b6dd78f3c802",
     "data": "2026-11-19"
@@ -44,8 +52,8 @@
     "data": "2026-09-11"
   },
   "https://www.inginet.it/en/services/": {
-    "impronta": "88f4e0bf15b3",
-    "data": "2026-09-11"
+    "impronta": "c90960cfa0ca",
+    "data": "2026-12-22"
   },
   "https://www.inginet.it/en/seo-and-indexing/": {
     "impronta": "dd023037b946",
@@ -80,8 +88,8 @@
     "data": "2026-09-11"
   },
   "https://www.inginet.it/de/leistungen/": {
-    "impronta": "e4b61a562b44",
-    "data": "2026-09-11"
+    "impronta": "e5abead5f362",
+    "data": "2026-12-22"
   },
   "https://www.inginet.it/de/seo-und-indexierung/": {
     "impronta": "e7a86487605f",
@@ -116,8 +124,8 @@
     "data": "2026-09-11"
   },
   "https://www.inginet.it/fr/services/": {
-    "impronta": "e6e3c3dc3151",
-    "data": "2026-09-11"
+    "impronta": "bfec155227ce",
+    "data": "2026-12-22"
   },
   "https://www.inginet.it/fr/referencement-seo/": {
     "impronta": "60c83db7f68e",
@@ -152,8 +160,8 @@
     "data": "2026-09-11"
   },
   "https://www.inginet.it/es/servicios/": {
-    "impronta": "556986056d75",
-    "data": "2026-09-11"
+    "impronta": "2bc71f1b15fc",
+    "data": "2026-12-22"
   },
   "https://www.inginet.it/es/posicionamiento-seo/": {
     "impronta": "bcc97b960a7f",

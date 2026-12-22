@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { site, languages, slugs, navPages, defaultLang } from '../data/site.mjs';
+import { site, languages, languagesFor, slugs, navPages, defaultLang } from '../data/site.mjs';
 
 /* impronta dei file statici: forza il browser a ricaricarli dopo un rilascio */
 const __dir = path.dirname(fileURLToPath(import.meta.url));
@@ -22,7 +22,7 @@ export const esc = (s = '') =>
 
 /** URL relativa alla root del sito per una pagina in una lingua. */
 export function pageUrl(lang, key) {
-  const slug = slugs[lang][key];
+  const slug = slugs[lang][key] ?? slugs[lang].servizi;
   const base = lang === defaultLang ? '' : `/${lang}`;
   const u = `${base}/${slug ? slug + '/' : ''}`;
   return u || '/';
@@ -339,7 +339,7 @@ export function jsonLd(lang, key, t, extra = []) {
 export function layout({ lang, key, t, body, extraSchema = [], bodyClass = '', noindex = false, meta = null }) {
   const p = meta ? { ...t.pages[key], ...meta } : t.pages[key];
   const canonical = absUrl(lang, key);
-  const alts = noindex ? '' : languages
+  const alts = noindex ? '' : languagesFor(key)
     .map(l => `<link rel="alternate" hreflang="${l.hreflang}" href="${absUrl(l.code, key)}">`)
     .join('\n  ');
 
@@ -359,7 +359,7 @@ ${noindex ? '' : `<link rel="canonical" href="${canonical}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${esc(site.brand)}">
 <meta property="og:locale" content="${languages.find(l => l.code === lang).locale}">
-${languages.filter(l => l.code !== lang).map(l => `<meta property="og:locale:alternate" content="${l.locale}">`).join('\n')}
+${languagesFor(key).filter(l => l.code !== lang).map(l => `<meta property="og:locale:alternate" content="${l.locale}">`).join('\n')}
 ${noindex ? '' : `<meta property="og:url" content="${canonical}">`}
 <meta property="og:title" content="${esc(p.title)}">
 <meta property="og:description" content="${esc(p.description)}">

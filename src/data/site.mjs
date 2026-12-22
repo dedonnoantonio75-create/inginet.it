@@ -70,10 +70,17 @@ export const defaultLang = 'it';
 // Chiavi di pagina + slug localizzati (SEO: URL nella lingua dell'utente)
 export const pages = ['home', 'ai', 'servizi', 'seo', 'clienti', 'chisiamo', 'contatti', 'privacy', 'cookie'];
 
+/* Pagine per le ricerche della zona: esistono solo in italiano, quindi niente hreflang.
+   Dalle altre lingue il selettore porta alla pagina dei servizi. */
+export const pagesIt = ['sitiweb', 'gestionali'];
+export const pagesFor = lang => (lang === defaultLang ? [...pages, ...pagesIt] : pages);
+export const languagesFor = key => (pagesIt.includes(key) ? languages.filter(l => l.code === defaultLang) : languages);
+
 export const slugs = {
   it: {
     home: '', ai: 'intelligenza-artificiale', servizi: 'servizi', seo: 'seo-e-indicizzazione',
     clienti: 'clienti', chisiamo: 'chi-siamo', contatti: 'contatti', privacy: 'privacy', cookie: 'cookie',
+    sitiweb: 'siti-web', gestionali: 'gestionali-personalizzati',
   },
   en: {
     home: '', ai: 'artificial-intelligence', servizi: 'services', seo: 'seo-and-indexing',
@@ -159,19 +166,18 @@ const GEST = SRV + '/gestionali-per-attivita-ricettive-channel-manager-maglie-le
 export const redirects = {
   [OLD]: 'home',
   [OLD + '/cookie-policy-ue']: 'cookie',
-  [OLD + '/siti-web-vetrina-ed-e-commerce-maglie-lecce-salento-puglia-italia']: 'servizi',
+  [OLD + '/siti-web-vetrina-ed-e-commerce-maglie-lecce-salento-puglia-italia']: 'sitiweb',
   [OLD + '/chi-siamo-realizzazione-siti-web-e-commerce-gestionali-portali-app-software-maglie-lecce-salento-puglia-italia']: 'chisiamo',
   [OLD + '/contattaci-per-realizzare-il-tuo-progetto-app-software-web-maglie-lecce-salento-puglia']: 'contatti',
   [SRV]: 'servizi',
   [SRV + '/digital-marketing-maglie-lecce-puglia']: 'seo',
   [SRV + '/riprese-aeree-con-drone-maglie-lecce-salento-puglia-italia']: 'servizi',
-  [GEST]: 'servizi',
-  [GEST + '/ristoranti-menu-online-e-sistemi-di-prenotazione-tavoli-maglie-lecce-puglia-italia']: 'servizi',
-  [GEST + '/hotel-gestionali-channel-manager-maglie-lecce-salento-puglia-italia']: 'servizi',
-  [GEST + '/noleggio-software-gestionali-rent-car-barche-bici-scooter-maglie-lecce-salento-puglia-italia']: 'servizi',
+  [GEST]: 'gestionali',
+  [GEST + '/ristoranti-menu-online-e-sistemi-di-prenotazione-tavoli-maglie-lecce-puglia-italia']: 'gestionali',
+  [GEST + '/hotel-gestionali-channel-manager-maglie-lecce-salento-puglia-italia']: 'gestionali',
+  [GEST + '/noleggio-software-gestionali-rent-car-barche-bici-scooter-maglie-lecce-salento-puglia-italia']: 'gestionali',
   'contattaci': 'contatti',
-  'siti-web': 'servizi',
-  'gestionali-per-attivita': 'servizi',
+  'gestionali-per-attivita': 'gestionali',
   'digital-marketing': 'seo',
   'riprese-aeree': 'servizi',
   'cookie-policy-ue': 'cookie',

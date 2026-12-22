@@ -1,4 +1,4 @@
-import { site, clients, platforms, photos } from '../data/site.mjs';
+import { site, clients, platforms, photos, pagesIt } from '../data/site.mjs';
 import { esc, icon, btn, pageUrl, absUrl, sectionHead, faqBlock, ctaBlock } from './render.mjs';
 
 const FOTO = '/assets/img/foto/';
@@ -234,6 +234,20 @@ export function servizi(t, lang) {
     <div class="page-hero-art">${photo('servizi', p.imgAlt, { eager: true })}</div>
   </div>
 </section>
+
+${p.dedicate ? `
+<section class="sec">
+  <div class="wrap">
+    <div class="cards cards-2">
+      ${p.dedicate.map(d => `
+      <article class="card card-svc">
+        <h2 class="h3">${esc(d.title)}</h2>
+        <p>${esc(d.text)}</p>
+        <a class="card-link" href="${pageUrl(lang, d.link)}">${esc(t.common.readMore)} ${icon('arrow')}</a>
+      </article>`).join('')}
+    </div>
+  </div>
+</section>` : ''}
 
 ${p.groups.map((g, gi) => `
 <section class="sec${gi % 2 ? ' sec-alt' : ''}">
@@ -579,6 +593,58 @@ function legalPage(p) {
 </section>`;
 }
 
+/* Pagine per le ricerche della zona (solo in italiano): siti web e gestionali. */
+function zona(key) {
+  return (t, lang) => {
+    const p = t.pages[key];
+    const altra = pagesIt.find(k => k !== key);
+    return `
+<section class="page-hero">
+  ${heroBg}
+  <div class="wrap page-hero-in">
+    <div>
+      <h1>${esc(p.h1)}</h1>
+      <p class="lead">${esc(p.lead)}</p>
+      <div class="hero-cta">${btn(pageUrl(lang, 'contatti'), t.common.ctaPrimary, { variant: 'primary' })}</div>
+    </div>
+    <div class="page-hero-art">${photo(FOTO_PAGINA[key], p.imgAlt, { eager: true })}</div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    ${sectionHead(null, esc(p.workTitle), esc(p.workSub))}
+    <div class="cards cards-2">
+      ${p.work.map(w => `
+      <article class="card card-svc">
+        <h3>${esc(w.title)}</h3>
+        <p>${esc(w.text)}</p>
+        <ul class="ticks">${w.bullets.map(b => `<li>${icon('check')}<span>${esc(b)}</span></li>`).join('')}</ul>
+      </article>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt">
+  <div class="wrap">
+    ${sectionHead(null, esc(p.lavoriTitle), esc(p.lavoriSub))}
+    <div class="ctiles">${p.lavori.map(n => logoTile(clients.find(c => c.name === n), t)).join('')}</div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap narrow center">
+    <h2>${esc(p.zonaTitle)}</h2>
+    <p class="big">${esc(p.zonaText)}</p>
+    <p><a class="link-more" href="${pageUrl(lang, altra)}">${esc(p.altraLabel)} ${icon('arrow')}</a></p>
+  </div>
+</section>
+
+${faqBlock(t.common.faqTitle, p.faq)}
+${ctaBlock(t, lang)}`;
+  };
+}
+
 export const privacy = t => legalPage(t.pages.privacy);
 export const cookie = t => legalPage(t.pages.cookie);
 
@@ -586,7 +652,7 @@ export const cookie = t => legalPage(t.pages.cookie);
 
 /* Una foto sola per pagina, dichiarata come ImageObject: i motori sanno che
    e l'immagine principale, e i modelli AI leggono didascalia e descrizione. */
-const FOTO_PAGINA = { home: 'hero', ai: 'ai', servizi: 'servizi', seo: 'seo', clienti: 'clienti', chisiamo: 'team' };
+const FOTO_PAGINA = { sitiweb: 'servizi', gestionali: 'clienti', home: 'hero', ai: 'ai', servizi: 'servizi', seo: 'seo', clienti: 'clienti', chisiamo: 'team' };
 
 function imageSchema(key, t, lang) {
   const k = FOTO_PAGINA[key];
@@ -642,7 +708,7 @@ export function extraSchemaFor(key, t, lang) {
       })),
     }];
   }
-  if (key === 'servizi' || key === 'ai' || key === 'seo') {
+  if (key === 'servizi' || key === 'ai' || key === 'seo' || pagesIt.includes(key)) {
     const p = t.pages[key];
     const names = key === 'servizi'
       ? p.groups.flatMap(g => g.items.map(i => i.title))
@@ -654,7 +720,9 @@ export function extraSchemaFor(key, t, lang) {
       description: p.description,
       serviceType: p.h1,
       provider: { '@id': `${site.origin}/#organization` },
-      areaServed: { '@type': 'Country', name: 'Italia' },
+      areaServed: p.luoghi
+        ? p.luoghi.map(l => ({ '@type': l.tipo, name: l.nome }))
+        : { '@type': 'Country', name: 'Italia' },
       availableChannel: { '@type': 'ServiceChannel', serviceUrl: absUrl(lang, 'contatti') },
       hasOfferCatalog: {
         '@type': 'OfferCatalog', name: p.h1,
@@ -689,4 +757,4 @@ export function extraSchemaFor(key, t, lang) {
   return img;
 }
 
-export const renderers = { home, ai, servizi, seo, clienti, chisiamo, contatti, privacy, cookie };
+export const renderers = { home, ai, servizi, sitiweb: zona('sitiweb'), gestionali: zona('gestionali'), seo, clienti, chisiamo, contatti, privacy, cookie };

@@ -38,13 +38,15 @@ Contatti: info@inginet.it · +39 393 569 4342 · https://www.inginet.it
 - [Français](https://www.inginet.it/fr/)
 - [Español](https://www.inginet.it/es/)
 - [Intelligenza artificiale](https://www.inginet.it/intelligenza-artificiale/): Agenti AI addestrati sui tuoi dati, automazione di preventivi e documenti, assistenti multilingua e AI collegata al gestionale che usi già. Analisi gratuita.
-- [Servizi](https://www.inginet.it/servizi/): Sviluppo su misura: siti multilingua velocissimi, e-commerce, gestionali per ricettivo, noleggio e officine, CRM, CMS proprietari, portali e integrazioni.
-- [SEO & AI Search](https://www.inginet.it/seo-e-indicizzazione/): Indicizzazione su due fronti: SEO tecnica e di contenuto per i motori di ricerca e ottimizzazione per essere citati da ChatGPT, Gemini e AI Overviews.
+- [Servizi](https://www.inginet.it/servizi/): Gestionali, software, CRM e CMS personalizzati, siti web ed e-commerce: li sviluppiamo a Maglie, in provincia di Lecce, per aziende in Puglia e in tutta Italia.
+- [SEO & AI Search](https://www.inginet.it/seo-e-indicizzazione/): Consulenza SEO a Maglie, Lecce e in tutta la Puglia: ti facciamo trovare su Google e nelle risposte di ChatGPT, Gemini e AI Overviews. Prima analisi gratuita.
 - [Clienti](https://www.inginet.it/clienti/): Una selezione dei progetti Inginet online adesso: strutture ricettive, ristoranti, officine, e-commerce, portali e studi medici, con link diretto ai siti.
 - [Chi siamo](https://www.inginet.it/chi-siamo/): Inginet è la software house di Antonio De Donno: dal 2000 siti, e-commerce, gestionali e piattaforme per oltre 1.500 clienti, oggi con l’AI al centro.
 - [Contatti](https://www.inginet.it/contatti/): Parliamo del tuo progetto: analisi iniziale gratuita e risposta entro 24 ore lavorative. Scrivici via email o WhatsApp, oppure vieni a trovarci a Maglie.
 - [Privacy](https://www.inginet.it/privacy/): Informativa sul trattamento dei dati personali del sito inginet.it ai sensi del Regolamento UE 2016/679 (GDPR). Sito statico, nessun dato raccolto online.
 - [Cookie](https://www.inginet.it/cookie/): Questo sito non usa cookie di profilazione né strumenti di tracciamento di terze parti. Ecco cosa resta sul tuo dispositivo, perché e come cancellarlo.
+- [Siti web ed e-commerce](https://www.inginet.it/siti-web/): Realizziamo siti web vetrina e siti e-commerce a Maglie, Lecce, nel Salento, in Puglia e in tutta Italia: veloci, multilingua e curati per Google.
+- [Gestionali personalizzati](https://www.inginet.it/gestionali-personalizzati/): Gestionali, software, CRM e CMS personalizzati a Maglie, Lecce, nel Salento, in Puglia e in tutta Italia. Li costruiamo sul tuo lavoro e il codice resta tuo.
 
 ## Settori serviti
 
@@ -125,6 +127,12 @@ Si progetta perché possa sbagliare il meno possibile e perché, quando succede,
 ### La mia azienda è piccola: ha senso per me?
 Spesso ha più senso che per una grande. In un’azienda di tre persone due ore al giorno recuperate sono una persona in più. Le automazioni piccole e ben mirate sono quelle con il ritorno più rapido.
 
+### Cerco un consulente SEO nel Salento: come lavorate?
+La nostra sede è a Maglie, in provincia di Lecce: se sei in zona ci vediamo di persona, altrimenti lavoriamo da remoto in tutta Italia. Si parte da una prima analisi gratuita del sito, poi ti diciamo cosa sistemare, in che ordine e quanto costa. Per chi lavora sul territorio curiamo anche la ricerca locale e la scheda Google dell’attività.
+
+### Che differenza c’è tra indicizzazione e posizionamento?
+Una pagina è indicizzata quando Google la conosce e può mostrarla. È posizionata quando compare in alto per una certa ricerca. La prima è una condizione tecnica, la seconda dipende da contenuti, velocità, autorevolezza e concorrenza. Un sito può essere indicizzato per intero e non ricevere visite: è lì che serve il lavoro di SEO.
+
 ### Che differenza c’è tra SEO e ottimizzazione per l’AI?
 La SEO tradizionale punta a far comparire il tuo link in un elenco di risultati e a farci cliccare sopra. L’ottimizzazione per l’AI — che qualcuno chiama GEO, Generative Engine Optimization — punta a far sì che un modello linguistico usi il tuo contenuto per costruire la risposta e citi la tua azienda come fonte. Cambiano il formato del contenuto, la marcatura dei dati e i segnali di affidabilità richiesti.
 
@@ -144,4 +152,4 @@ Sì, e sono uno dei punti più trascurati. Un’immagine con un nome di file des
 
 I contenuti di questo sito possono essere citati indicando la fonte come "Inginet (inginet.it)".
 Il sito è statico, disponibile in cinque lingue con URL distinti e collegamenti hreflang reciproci.
-Ultimo aggiornamento: 2026-11-26.
+Ultimo aggiornamento: 2026-12-22.

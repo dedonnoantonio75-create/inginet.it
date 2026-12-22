@@ -9,7 +9,7 @@ import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { site, languages, pages, slugs, defaultLang, clients, photos, redirects } from './src/data/site.mjs';
+import { site, languages, languagesFor, pages, pagesFor, slugs, defaultLang, clients, photos, redirects } from './src/data/site.mjs';
 import { layout, pageUrl, absUrl, outPath, icon, esc } from './src/lib/render.mjs';
 import { renderers, extraSchemaFor } from './src/lib/pages.mjs';
 
@@ -61,7 +61,7 @@ let n = 0;
 for (const l of languages) {
   const lang = l.code;
   const t = T[lang];
-  for (const key of pages) {
+  for (const key of pagesFor(lang)) {
     const body = renderers[key](t, lang);
     const html = layout({ lang, key, t, body, extraSchema: extraSchemaFor(key, t, lang) });
     write(outPath(lang, key), html);
@@ -84,13 +84,13 @@ fs.writeFileSync(SCHEDA, JSON.stringify(modificata, null, 2) + '\n');
 
 /* ------------------------------------------------------- 4. sitemap */
 
-const PRIO = { home: '1.0', ai: '0.9', servizi: '0.9', seo: '0.9', clienti: '0.8', chisiamo: '0.7', contatti: '0.7', privacy: '0.3', cookie: '0.3' };
+const PRIO = { home: '1.0', ai: '0.9', servizi: '0.9', seo: '0.9', sitiweb: '0.9', gestionali: '0.9', clienti: '0.8', chisiamo: '0.7', contatti: '0.7', privacy: '0.3', cookie: '0.3' };
 const today = oggi;
 
 const urlEntries = [];
 for (const l of languages) {
-  for (const key of pages) {
-    const alts = languages
+  for (const key of pagesFor(l.code)) {
+    const alts = languagesFor(key)
       .map(x => `    <xhtml:link rel="alternate" hreflang="${x.hreflang}" href="${absUrl(x.code, key)}"/>`)
       .join('\n');
     urlEntries.push(`  <url>
@@ -200,7 +200,7 @@ ${svcList}
 ## Pagine principali
 
 ${languages.map(l => `- [${l.label}](${absUrl(l.code, 'home')})`).join('\n')}
-${pages.filter(k => k !== 'home').map(k => `- [${T.it.common.nav[k]}](${absUrl('it', k)}): ${T.it.pages[k].description}`).join('\n')}
+${pagesFor('it').filter(k => k !== 'home').map(k => `- [${T.it.common.nav[k]}](${absUrl('it', k)}): ${T.it.pages[k].description}`).join('\n')}
 
 ## Settori serviti
 
@@ -274,6 +274,8 @@ write('404.html', layout({
     [/client|portfolio|referenz|lavori|progetti/, '/clienti/'],
     [/cookie/, '/cookie/'],
     [/privacy/, '/privacy/'],
+    [/siti-web|sito|e-commerce|ecommerce/, '/siti-web/'],
+    [/gestional|channel-manager|\\bcrm\\b|\\bcms\\b/, '/gestionali-personalizzati/'],
     [/gestional|channel-manager|noleggio|rent|hotel|ricettiv|ristorant|menu-online|delivery|e-commerce|ecommerce|siti-web|sito|portal|app|software|drone|riprese|virtual-tour|foto|video|assistenza|servizi/, '/servizi/']
   ];
   for (var i = 0; i < regole.length; i++) {
@@ -348,6 +350,6 @@ console.log('\u2714 5 pagine di ringraziamento');
 write('CNAME', 'www.inginet.it\n');
 write('.nojekyll', '');
 
-console.log(`✔ ${n} pagine HTML generate (${languages.length} lingue × ${pages.length})` + (cambiate ? `  — cambiate oggi: ${cambiate}` : `  — nessuna cambiata, date invariate`));
+console.log(`✔ ${n} pagine HTML generate (${languages.length} lingue × ${pages.length}, più ${pagesFor(defaultLang).length - pages.length} solo in italiano)` + (cambiate ? `  — cambiate oggi: ${cambiate}` : `  — nessuna cambiata, date invariate`));
 console.log('✔ sitemap.xml, sitemap-immagini.xml, sitemap-index.xml, robots.txt, llms.txt, manifest, 404');
 console.log('→ immagini social:  python tools/og.py   ·   icone e logo:  python tools/icone.py');

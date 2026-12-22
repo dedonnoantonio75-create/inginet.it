@@ -37,7 +37,7 @@ Contatti: info@inginet.it · +39 393 569 4342 · https://www.inginet.it
 - [Deutsch](https://www.inginet.it/de/)
 - [Français](https://www.inginet.it/fr/)
 - [Español](https://www.inginet.it/es/)
-- [Intelligenza artificiale](https://www.inginet.it/intelligenza-artificiale/): Agenti AI addestrati sui tuoi dati, automazione di preventivi e documenti, assistenti multilingua e AI collegata al gestionale che usi già. Analisi gratuita.
+- [Intelligenza artificiale](https://www.inginet.it/intelligenza-artificiale/): Agenti AI, automazioni e assistenti multilingua collegati al tuo gestionale. Da Maglie, Lecce, per aziende del Salento, della Puglia e di tutta Italia.
 - [Servizi](https://www.inginet.it/servizi/): Gestionali, software, CRM e CMS personalizzati, siti web ed e-commerce: li sviluppiamo a Maglie, in provincia di Lecce, per aziende in Puglia e in tutta Italia.
 - [SEO & AI Search](https://www.inginet.it/seo-e-indicizzazione/): Consulenza SEO a Maglie, Lecce e in tutta la Puglia: ti facciamo trovare su Google e nelle risposte di ChatGPT, Gemini e AI Overviews. Prima analisi gratuita.
 - [Clienti](https://www.inginet.it/clienti/): Una selezione dei progetti Inginet online adesso: strutture ricettive, ristoranti, officine, e-commerce, portali e studi medici, con link diretto ai siti.
@@ -45,8 +45,8 @@ Contatti: info@inginet.it · +39 393 569 4342 · https://www.inginet.it
 - [Contatti](https://www.inginet.it/contatti/): Parliamo del tuo progetto: analisi iniziale gratuita e risposta entro 24 ore lavorative. Scrivici via email o WhatsApp, oppure vieni a trovarci a Maglie.
 - [Privacy](https://www.inginet.it/privacy/): Informativa sul trattamento dei dati personali del sito inginet.it ai sensi del Regolamento UE 2016/679 (GDPR). Sito statico, nessun dato raccolto online.
 - [Cookie](https://www.inginet.it/cookie/): Questo sito non usa cookie di profilazione né strumenti di tracciamento di terze parti. Ecco cosa resta sul tuo dispositivo, perché e come cancellarlo.
-- [Siti web ed e-commerce](https://www.inginet.it/siti-web/): Realizziamo siti web vetrina e siti e-commerce a Maglie, Lecce, nel Salento, in Puglia e in tutta Italia: veloci, multilingua e curati per Google.
-- [Gestionali personalizzati](https://www.inginet.it/gestionali-personalizzati/): Gestionali, software, CRM e CMS personalizzati a Maglie, Lecce, nel Salento, in Puglia e in tutta Italia. Li costruiamo sul tuo lavoro e il codice resta tuo.
+- [Siti web ed e-commerce](https://www.inginet.it/siti-web-e-commerce-maglie-lecce/): Realizziamo siti web vetrina e siti e-commerce a Maglie, Lecce, nel Salento, in Puglia e in tutta Italia: veloci, multilingua e curati per Google.
+- [Gestionali personalizzati](https://www.inginet.it/gestionali-crm-cms-personalizzati-lecce/): Gestionali, software, CRM e CMS personalizzati a Maglie, Lecce, nel Salento, in Puglia e in tutta Italia. Li costruiamo sul tuo lavoro e il codice resta tuo.
 
 ## Settori serviti
 

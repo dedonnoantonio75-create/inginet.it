@@ -274,8 +274,8 @@ write('404.html', layout({
     [/client|portfolio|referenz|lavori|progetti/, '/clienti/'],
     [/cookie/, '/cookie/'],
     [/privacy/, '/privacy/'],
-    [/siti-web|sito|e-commerce|ecommerce/, '/siti-web/'],
-    [/gestional|channel-manager|\\bcrm\\b|\\bcms\\b/, '/gestionali-personalizzati/'],
+    [/siti-web|sito|e-commerce|ecommerce/, '/siti-web-e-commerce-maglie-lecce/'],
+    [/gestional|channel-manager|\\bcrm\\b|\\bcms\\b/, '/gestionali-crm-cms-personalizzati-lecce/'],
     [/gestional|channel-manager|noleggio|rent|hotel|ricettiv|ristorant|menu-online|delivery|e-commerce|ecommerce|siti-web|sito|portal|app|software|drone|riprese|virtual-tour|foto|video|assistenza|servizi/, '/servizi/']
   ];
   for (var i = 0; i < regole.length; i++) {

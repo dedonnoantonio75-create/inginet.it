@@ -80,7 +80,7 @@ export const slugs = {
   it: {
     home: '', ai: 'intelligenza-artificiale', servizi: 'servizi', seo: 'seo-e-indicizzazione',
     clienti: 'clienti', chisiamo: 'chi-siamo', contatti: 'contatti', privacy: 'privacy', cookie: 'cookie',
-    sitiweb: 'siti-web', gestionali: 'gestionali-personalizzati',
+    sitiweb: 'siti-web-e-commerce-maglie-lecce', gestionali: 'gestionali-crm-cms-personalizzati-lecce',
   },
   en: {
     home: '', ai: 'artificial-intelligence', servizi: 'services', seo: 'seo-and-indexing',
@@ -177,6 +177,8 @@ export const redirects = {
   [GEST + '/hotel-gestionali-channel-manager-maglie-lecce-salento-puglia-italia']: 'gestionali',
   [GEST + '/noleggio-software-gestionali-rent-car-barche-bici-scooter-maglie-lecce-salento-puglia-italia']: 'gestionali',
   'contattaci': 'contatti',
+  'siti-web': 'sitiweb',
+  'gestionali-personalizzati': 'gestionali',
   'gestionali-per-attivita': 'gestionali',
   'digital-marketing': 'seo',
   'riprese-aeree': 'servizi',

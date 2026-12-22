@@ -177,11 +177,11 @@ export default {
     },
 
     ai: {
-      title: 'Intelligenza artificiale per aziende su misura | Inginet',
-      description: 'Agenti AI addestrati sui tuoi dati, automazione di preventivi e documenti, assistenti multilingua e AI collegata al gestionale che usi già. Analisi gratuita.',
-      keywords: 'intelligenza artificiale per aziende, agenti AI su misura, chatbot aziendale addestrato sui propri dati, RAG documenti aziendali, automazione processi con AI, AI nel gestionale, assistente virtuale multilingua, machine learning PMI, consulenza AI Italia',
-      h1: 'Intelligenza artificiale che lavora, non che fa scena',
-      lead: 'L’AI serve a qualcosa solo quando toglie lavoro ripetitivo alle persone e restituisce tempo all’azienda. Noi partiamo sempre da lì: quale attività ti sta mangiando le ore, e come la facciamo fare a una macchina senza perdere il controllo.',
+      title: 'Intelligenza artificiale per aziende a Lecce e in Puglia | Inginet',
+      description: 'Agenti AI, automazioni e assistenti multilingua collegati al tuo gestionale. Da Maglie, Lecce, per aziende del Salento, della Puglia e di tutta Italia.',
+      keywords: 'intelligenza artificiale per aziende, agenti AI su misura, chatbot aziendale addestrato sui propri dati, RAG documenti aziendali, automazione processi con AI, AI nel gestionale, assistente virtuale multilingua, machine learning PMI, consulenza AI Italia, intelligenza artificiale Lecce, intelligenza artificiale Salento, intelligenza artificiale Puglia',
+      h1: 'Intelligenza artificiale per aziende a Lecce, nel Salento e in Puglia',
+      lead: 'Intelligenza artificiale che lavora, non che fa scena. L’AI serve a qualcosa solo quando toglie lavoro ripetitivo alle persone e restituisce tempo all’azienda. Noi partiamo sempre da lì: quale attività ti sta mangiando le ore, e come la facciamo fare a una macchina senza perdere il controllo. Lo facciamo da Maglie, per aziende di Lecce, del Salento, della Puglia e di tutta Italia.',
       imgAlt: 'Dashboard di un gestionale con analisi dei dati e automazioni di intelligenza artificiale sviluppato da Inginet',
       intro: {
         title: 'Partiamo da una domanda scomoda: cosa rifate a mano ogni giorno?',

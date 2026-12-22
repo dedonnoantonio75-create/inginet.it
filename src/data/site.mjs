@@ -72,7 +72,7 @@ export const pages = ['home', 'ai', 'servizi', 'seo', 'clienti', 'chisiamo', 'co
 
 /* Pagine per le ricerche della zona: esistono solo in italiano, quindi niente hreflang.
    Dalle altre lingue il selettore porta alla pagina dei servizi. */
-export const pagesIt = ['sitiweb', 'gestionali'];
+export const pagesIt = ['sitiweb', 'gestionali', 'nexora'];
 export const pagesFor = lang => (lang === defaultLang ? [...pages, ...pagesIt] : pages);
 export const languagesFor = key => (pagesIt.includes(key) ? languages.filter(l => l.code === defaultLang) : languages);
 
@@ -80,7 +80,7 @@ export const slugs = {
   it: {
     home: '', ai: 'intelligenza-artificiale', servizi: 'servizi', seo: 'seo-e-indicizzazione',
     clienti: 'clienti', chisiamo: 'chi-siamo', contatti: 'contatti', privacy: 'privacy', cookie: 'cookie',
-    sitiweb: 'siti-web-e-commerce-maglie-lecce', gestionali: 'gestionali-crm-cms-personalizzati-lecce',
+    sitiweb: 'siti-web-e-commerce-maglie-lecce', gestionali: 'gestionali-crm-cms-personalizzati-lecce', nexora: 'gestionale-per-negozi-nexora',
   },
   en: {
     home: '', ai: 'artificial-intelligence', servizi: 'services', seo: 'seo-and-indexing',

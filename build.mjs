@@ -84,7 +84,7 @@ fs.writeFileSync(SCHEDA, JSON.stringify(modificata, null, 2) + '\n');
 
 /* ------------------------------------------------------- 4. sitemap */
 
-const PRIO = { home: '1.0', ai: '0.9', servizi: '0.9', seo: '0.9', sitiweb: '0.9', gestionali: '0.9', clienti: '0.8', chisiamo: '0.7', contatti: '0.7', privacy: '0.3', cookie: '0.3' };
+const PRIO = { home: '1.0', ai: '0.9', servizi: '0.9', seo: '0.9', sitiweb: '0.9', gestionali: '0.9', nexora: '0.9', clienti: '0.8', chisiamo: '0.7', contatti: '0.7', privacy: '0.3', cookie: '0.3' };
 const today = oggi;
 
 const urlEntries = [];
@@ -275,6 +275,7 @@ write('404.html', layout({
     [/cookie/, '/cookie/'],
     [/privacy/, '/privacy/'],
     [/siti-web|sito|e-commerce|ecommerce/, '/siti-web-e-commerce-maglie-lecce/'],
+    [/nexora|negozi/, '/gestionale-per-negozi-nexora/'],
     [/gestional|channel-manager|\\bcrm\\b|\\bcms\\b/, '/gestionali-crm-cms-personalizzati-lecce/'],
     [/gestional|channel-manager|noleggio|rent|hotel|ricettiv|ristorant|menu-online|delivery|e-commerce|ecommerce|siti-web|sito|portal|app|software|drone|riprese|virtual-tour|foto|video|assistenza|servizi/, '/servizi/']
   ];

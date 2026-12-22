@@ -11,6 +11,7 @@ export default {
       servizi: 'Servizi',
       sitiweb: 'Siti web ed e-commerce',
       gestionali: 'Gestionali personalizzati',
+      nexora: 'Nexora, gestionale per negozi',
       seo: 'SEO & AI Search',
       clienti: 'Clienti',
       chisiamo: 'Chi siamo',
@@ -230,6 +231,7 @@ export default {
       dedicate: [
         { title: 'Siti web vetrina ed e-commerce', text: 'Quale sito ti serve, cosa comprende e i lavori che abbiamo già fatto nel Salento e in Puglia.', link: 'sitiweb' },
         { title: 'Gestionali, software, CRM e CMS personalizzati', text: 'Come costruiamo il software sul tuo modo di lavorare, con gli esempi già in funzione.', link: 'gestionali' },
+        { title: 'Nexora, il gestionale per negozi', text: 'Cassa, magazzino, fornitori, sito ed eBay sugli stessi dati. Nato dentro un negozio vero.', link: 'nexora' },
       ],
       groups: [
         {
@@ -318,7 +320,7 @@ export default {
       lavori: ['Style Sport 2', 'Brunitta', 'Classe A Elettrodomestici', 'Vivaio del Sud', 'Dolphin Marine', 'Cala dei Balcani', 'Le Dimore di Hanqorias', 'Marra 360'],
       zonaTitle: 'Da Maglie a tutta Italia',
       zonaText: 'La nostra sede è a Maglie, in via Marconi. Se lavori a Lecce o nel Salento ci vediamo di persona; nel resto della Puglia e d’Italia lavoriamo in videochiamata, con la stessa cura.',
-      altraLabel: 'Ti serve anche un gestionale? Guarda i software personalizzati',
+      altre: [{ link: 'gestionali', label: 'Ti serve anche un gestionale? Guarda i software personalizzati' }],
       faq: [
         { q: 'Quanto costa un sito web vetrina o un e-commerce?', a: 'Dipende da quante pagine, lingue e funzioni servono: un sito vetrina costa meno di un e-commerce. La prima analisi è gratuita e alla fine ricevi un preventivo chiuso, con i tempi scritti.' },
         { q: 'Meglio un sito vetrina o un e-commerce?', a: 'Se i clienti ti chiamano, vengono da te o chiedono un preventivo, basta un sito vetrina. Se vuoi vendere e incassare online serve un e-commerce. Si può anche partire dalla vetrina e aggiungere la vendita dopo.' },
@@ -353,12 +355,51 @@ export default {
       lavori: ['Olvix', 'Cardia360', 'Style Sport 2', 'Sodero Autonoleggio', 'Odegos Property Management', 'Netpollwork'],
       zonaTitle: 'Una software house vicina, da Maglie a tutta Italia',
       zonaText: 'Se la tua azienda è a Lecce o nel Salento veniamo a vedere come lavori. Nel resto della Puglia e d’Italia facciamo tutto a distanza: analisi, formazione e assistenza.',
-      altraLabel: 'Ti serve anche il sito? Guarda siti vetrina ed e-commerce',
+      altre: [
+        { link: 'nexora', label: 'Hai un negozio? Guarda Nexora, il nostro gestionale già pronto' },
+        { link: 'sitiweb', label: 'Ti serve anche il sito? Guarda siti vetrina ed e-commerce' },
+      ],
       faq: [
         { q: 'Quanto costa un gestionale personalizzato?', a: 'Dipende da quante cose deve fare e da quante persone lo usano. La prima analisi è gratuita: alla fine ricevi un preventivo chiuso con i tempi scritti. Se per il tuo caso basta un programma già pronto, te lo diciamo.' },
         { q: 'Che differenza c’è tra gestionale, CRM e CMS?', a: 'Il gestionale manda avanti il lavoro: ordini, prenotazioni, magazzino, incassi. Il CRM segue i clienti e le trattative. Il CMS serve ad aggiornare il sito. Possiamo farne uno solo o collegarli tra loro.' },
         { q: 'Posso recuperare i dati del programma che uso adesso?', a: 'Nella maggior parte dei casi sì. Se il vecchio programma permette di esportare i dati, li controlliamo e li portiamo nel nuovo prima di partire.' },
         { q: 'Il software resta mio?', a: 'Sì. Sorgenti, banca dati e documentazione sono tuoi, e puoi portarli dove vuoi.' },
+      ],
+    },
+
+    nexora: {
+      title: 'Nexora: gestionale per negozi, cassa e magazzino | Inginet',
+      description: 'Nexora è il gestionale per negozi di Inginet: cassa, magazzino, fornitori, fatture elettroniche, sito ed eBay sugli stessi dati. Da Maglie a tutta Italia.',
+      keywords: 'gestionale per negozi, gestionale negozio, software cassa e magazzino, gestionale negozio con e-commerce, gestionale taglie e colori, gestionale eBay, programma per negozio, gestionale negozi Lecce, gestionale negozi Puglia, Nexora Inginet',
+      h1: 'Nexora, il gestionale per negozi: cassa, magazzino, sito ed eBay insieme',
+      lead: 'Vendi al banco e il sito lo sa. Vendi online e il magazzino si aggiorna. Nexora è il gestionale scritto da Inginet, a Maglie, lavorando dentro un negozio vero. Per negozi di Lecce, del Salento, della Puglia e di tutta Italia.',
+      imgAlt: 'Nexora, il gestionale per negozi sviluppato da Inginet a Maglie, Lecce',
+      luoghi: [
+        { tipo: 'City', nome: 'Maglie' }, { tipo: 'City', nome: 'Lecce' }, { tipo: 'AdministrativeArea', nome: 'Salento' },
+        { tipo: 'AdministrativeArea', nome: 'Puglia' }, { tipo: 'Country', nome: 'Italia' },
+      ],
+      workTitle: 'Cosa fa Nexora in negozio',
+      workSub: 'Un programma solo al posto di cassa, foglio di calcolo, sito e raccoglitori.',
+      work: [
+        { title: 'Cassa', text: 'La vendita al banco è veloce anche quando c’è fila, e ogni pezzo venduto esce subito dal magazzino.', bullets: ['Scontrino e fattura', 'Resi e cambi', 'Buoni regalo'] },
+        { title: 'Magazzino', text: 'Sai cosa hai, in che taglia e in che colore, senza andare a guardare sullo scaffale.', bullets: ['Taglie, colori e varianti', 'Etichette con codice EAN', 'Una sola giacenza per banco e online'] },
+        { title: 'Fornitori', text: 'La merce che arriva non si ricopia più a mano: il documento lo legge l’intelligenza artificiale e tu controlli.', bullets: ['Ordini ai fornitori', 'Fatture ricevute dallo SDI', 'DDT letti dall’intelligenza artificiale'] },
+        { title: 'Sito ed eBay', text: 'Il negozio online lavora sulle giacenze reali, così non vendi quello che non hai.', bullets: ['E-commerce collegato', 'eBay collegato', 'Sito in più lingue'] },
+        { title: 'Fatture e conti', text: 'I documenti e i numeri della giornata stanno nello stesso posto, pronti per il commercialista.', bullets: ['Fatturazione elettronica', 'Registri e scadenze', 'Quadratura al centesimo'] },
+        { title: 'Su misura per te', text: 'Ogni negozio vende a modo suo. Partiamo da Nexora, che funziona già, e lo adattiamo al tuo modo di lavorare.', bullets: ['Analisi iniziale gratuita', 'Funzioni aggiunte su richiesta', 'Parli direttamente con chi lo ha scritto'] },
+      ],
+      video: 'nexora',
+      zonaTitle: 'Da Maglie ai negozi di tutta Italia',
+      zonaText: 'Se il tuo negozio è a Lecce o nel Salento veniamo a vederlo. Nel resto della Puglia e d’Italia facciamo analisi e assistenza a distanza.',
+      altre: [
+        { link: 'sitiweb', label: 'Ti serve anche il sito? Guarda siti vetrina ed e-commerce' },
+        { link: 'gestionali', label: 'Non hai un negozio? Guarda i gestionali personalizzati' },
+      ],
+      faq: [
+        { q: 'Per quali negozi va bene Nexora?', a: 'Per i negozi che vendono prodotti al banco, online o in tutti e due i modi, anche con taglie, colori e varianti. È nato in un negozio di pesca, nautica e subacquea, e lo adattiamo al tuo settore.' },
+        { q: 'Si può collegare al sito e a eBay?', a: 'Sì. Banco, sito ed eBay usano le stesse giacenze: quando un pezzo si vende da una parte, risulta venduto anche dalle altre.' },
+        { q: 'Quanto costa Nexora?', a: 'Dipende da cosa ti serve: solo cassa e magazzino, oppure anche sito, eBay e fatture. Raccontaci come lavori: l’analisi iniziale è gratuita e alla fine ricevi un preventivo.' },
+        { q: 'Chi ha creato Nexora?', a: 'Inginet, software house di Maglie, in provincia di Lecce. È un programma nostro: per l’assistenza e le modifiche parli con chi lo ha scritto.' },
       ],
     },
 

@@ -597,7 +597,6 @@ function legalPage(p) {
 function zona(key) {
   return (t, lang) => {
     const p = t.pages[key];
-    const altra = pagesIt.find(k => k !== key);
     return `
 <section class="page-hero">
   ${heroBg}
@@ -625,18 +624,19 @@ function zona(key) {
   </div>
 </section>
 
+${p.video ? videoCase(VIDEO_CASES.find(v => v.key === p.video), t.pages.clienti[p.video], lang, false) : `
 <section class="sec sec-alt">
   <div class="wrap">
     ${sectionHead(null, esc(p.lavoriTitle), esc(p.lavoriSub))}
     <div class="ctiles">${p.lavori.map(n => logoTile(clients.find(c => c.name === n), t)).join('')}</div>
   </div>
-</section>
+</section>`}
 
 <section class="sec">
   <div class="wrap narrow center">
     <h2>${esc(p.zonaTitle)}</h2>
     <p class="big">${esc(p.zonaText)}</p>
-    <p><a class="link-more" href="${pageUrl(lang, altra)}">${esc(p.altraLabel)} ${icon('arrow')}</a></p>
+    ${p.altre.map(a => `<p><a class="link-more" href="${pageUrl(lang, a.link)}">${esc(a.label)} ${icon('arrow')}</a></p>`).join('')}
   </div>
 </section>
 
@@ -652,7 +652,7 @@ export const cookie = t => legalPage(t.pages.cookie);
 
 /* Una foto sola per pagina, dichiarata come ImageObject: i motori sanno che
    e l'immagine principale, e i modelli AI leggono didascalia e descrizione. */
-const FOTO_PAGINA = { sitiweb: 'servizi', gestionali: 'clienti', home: 'hero', ai: 'ai', servizi: 'servizi', seo: 'seo', clienti: 'clienti', chisiamo: 'team' };
+const FOTO_PAGINA = { sitiweb: 'servizi', gestionali: 'clienti', nexora: 'ai', home: 'hero', ai: 'ai', servizi: 'servizi', seo: 'seo', clienti: 'clienti', chisiamo: 'team' };
 
 function imageSchema(key, t, lang) {
   const k = FOTO_PAGINA[key];
@@ -757,4 +757,4 @@ export function extraSchemaFor(key, t, lang) {
   return img;
 }
 
-export const renderers = { home, ai, servizi, sitiweb: zona('sitiweb'), gestionali: zona('gestionali'), seo, clienti, chisiamo, contatti, privacy, cookie };
+export const renderers = { home, ai, servizi, sitiweb: zona('sitiweb'), gestionali: zona('gestionali'), nexora: zona('nexora'), seo, clienti, chisiamo, contatti, privacy, cookie };
